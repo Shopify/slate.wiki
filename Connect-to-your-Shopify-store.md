@@ -1,0 +1,3 @@
+Once you have bootstraped your development app, you will need to setup your `.env` file with the right information provided by Shopify.
+
+Check out the [@shopify/slate-env documentation](https://github.com/Shopify/slate/tree/1.x/packages/slate-env) on how to setup API access and where to find the `SLATE_PASSWORD`, `SLATE_THEME_ID`, and `SLATE_STORE` values necessary for the CLI to interact with the Shopify servers.
