@@ -1,14 +1,16 @@
-<p><a href="https://github.com/Shopify/slate/wiki">Home</a></p>
-<p><details><summary><a href="https://github.com/Shopify/slate/wiki/Getting-Started">Getting Started</a></summary>
+<p><a href="https://github.com/Shopify/slate/wiki"><strong>Home</strong></a></p>
+<p><details><summary><a href="https://github.com/Shopify/slate/wiki/Getting-Started"><strong>Getting Started</strong></a></summary>
   <div>└ <a href="https://github.com/Shopify/slate/wiki/Create-a-new-Slate-project">Create a new Slate project</a></div>
   <div>└ <a href="https://github.com/Shopify/slate/wiki/Connect-to-your-store">Connect to your store</a></div>
   <div>└ <a href="https://github.com/Shopify/slate/wiki/Start-developing">Start developing</a></div>
 </details></p>
-<p><details><summary><a href="https://github.com/Shopify/slate/wiki/Concepts">Concepts</a></summary>
+<p><details><summary><a href="https://github.com/Shopify/slate/wiki/Concepts"><strong>Concepts</strong></a></summary>
   <p>└ <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">What is Slate?</a>
 </details></p>
-<p><details><summary><a href="https://github.com/Shopify/slate/wiki/Guides">Guides</a></summary>
+<p><details><summary><a href="https://github.com/Shopify/slate/wiki/Guides"><strong>Guides</strong></a></summary>
   <p>└ <a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">How to create a trusted local SSL certificate</a></p>
 </details></p>
-<p><a href="https://github.com/Shopify/slate/wiki/Reference">Reference</a></p>
-<p><a href="https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md">Contributing</a></p>
+<p><details><summary><a href="https://github.com/Shopify/slate/wiki/Reference"><strong>Reference</strong></a></summary>
+  <p>└ <a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">How to create a trusted local SSL certificate</a></p>
+</details></p>
+<p><a href="https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md"><strong>Contributing</strong></a></p>
