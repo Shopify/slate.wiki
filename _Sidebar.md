@@ -1,0 +1,6 @@
+- [Intro](https://github.com/Shopify/slate/wiki)
+- [Getting Started](https://github.com/Shopify/slate/wiki/Getting-Started)
+- [Concepts](https://github.com/Shopify/slate/wiki/Concepts)
+- [Guides](https://github.com/Shopify/slate/wiki/Guides)
+- [Reference](https://github.com/Shopify/slate/wiki/Reference)
+- [Contributing](https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md)
