@@ -2,11 +2,9 @@
 
 **[Getting started](https://github.com/Shopify/slate/wiki/Getting-Started)**
 
- [1. Create a new Slate project](https://github.com/Shopify/slate/wiki/1.-Create-a-new-Slate-project)
-
- [2. Connect to your store](https://github.com/Shopify/slate/wiki/2.-Connect-to-your-store)
-
- [3. Start developing](https://github.com/Shopify/slate/wiki/3.-Start-developing)
+<div> <a href="https://github.com/Shopify/slate/wiki/1.-Create-a-new-Slate-project">1. Create a new Slate project</a></div>
+<div> <a href="https://github.com/Shopify/slate/wiki/2.-Connect-to-your-store">2. Connect to your store</a></div>
+<div> <a href="https://github.com/Shopify/slate/wiki/3.-Start-developing">3. Start developing</a></div>
 
 <p><details><summary><a href="https://github.com/Shopify/slate/wiki/Concepts"><strong>Concepts</strong></a></summary>
   <div>└ <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">What is Slate?</a></div>
