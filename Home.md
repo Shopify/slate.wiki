@@ -19,25 +19,11 @@ Slate empowers developers of all skill levels to build quality Shopify themes. S
 * [Optimized production build pipeline](#optimized-production-build)
 * [Configuration via slate.config.js](#configuration-via-slate.config.js)
 
+## Guides
+
+* [How to create a trusted local SSL certificate](https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate)
+
 ## Contributing
 
 For help on setting up the repo locally, building, testing, and contributing
 please see [CONTRIBUTING.md](https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md).
-
-## Code of Conduct
-
-All developers who wish to contribute through code or issues, take a look at the
-[Code of Conduct](https://github.com/Shopify/slate/blob/master/CODE_OF_CONDUCT.md).
-
-## License
-
-MIT, see [LICENSE](http://github.com/Shopify/slate/blob/master/LICENSE) for details.
-
-<img src="https://cdn.shopify.com/shopify-marketing_assets/builds/19.0.0/shopify-full-color-black.svg" width="200" />
-
-## Thanks
-
-We would like to specifically thank the following projects, for the inspiration and help in regards to the creation of Slate:
-
-* [create-react-app](https://github.com/facebookincubator/create-react-app)
-* [Dynamo's Shopify Pipeline](https://github.com/DynamoMTL/shopify-pipeline)
