@@ -4,9 +4,9 @@
 
 Slate empowers developers of all skill levels to build quality Shopify themes. Slate guides developers by providing a tested workflow and opinionated development toolkit, while also accommodating more established developers through advanced configuration.
 
-### 🚀 [Get started with a new Slate project](https://github.com/Shopify/slate/wiki/Getting-Started)
+#### 🚀 [Get started with a new Slate project](https://github.com/Shopify/slate/wiki/Getting-Started)
 
-## Features
+### Features
 
 * Dependency management via [Webpack](https://webpack.js.org/)
 * ES6+ support via [Babel](https://babeljs.io/)
@@ -19,11 +19,11 @@ Slate empowers developers of all skill levels to build quality Shopify themes. S
 * [Optimized production build pipeline](#optimized-production-build)
 * [Configuration via slate.config.js](#configuration-via-slate.config.js)
 
-## Guides
+### Guides
 
 * [How to create a trusted local SSL certificate](https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate)
 
-## Contributing
+### Contributing
 
 For help on setting up the repo locally, building, testing, and contributing
 please see [CONTRIBUTING.md](https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md).
