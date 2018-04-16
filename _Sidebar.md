@@ -20,7 +20,7 @@
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Guides">Guides</a></strong></div>
 
-<div> <a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">- How to create a trusted local SSL certificate</a></div>
+<div> <a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">- How to create a trusted local   SSL certificate</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/wiki/Reference"><strong>Reference</strong></a></div>
