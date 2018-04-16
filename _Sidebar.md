@@ -1,8 +1,8 @@
 <p><a href="https://github.com/Shopify/slate/wiki">Home</a></p>
 <p><details><summary><a href="https://github.com/Shopify/slate/wiki/Getting-Started">Getting Started</a></summary>
-  <div>└─ <a href="https://github.com/Shopify/slate/wiki/Create-a-new-Slate-project">Create a new Slate project</a></div>
-  <div>└─ <a href="https://github.com/Shopify/slate/wiki/Connect-to-your-store">Connect to your store</a></div>
-  <div>└─ <a href="https://github.com/Shopify/slate/wiki/Start-developing">Start developing</a></div>
+  <div>└ <a href="https://github.com/Shopify/slate/wiki/Create-a-new-Slate-project">Create a new Slate project</a></div>
+  <div>└ <a href="https://github.com/Shopify/slate/wiki/Connect-to-your-store">Connect to your store</a></div>
+  <div>└ <a href="https://github.com/Shopify/slate/wiki/Start-developing">Start developing</a></div>
 </details></p>
 <p><details><summary><a href="https://github.com/Shopify/slate/wiki/Concepts">Concepts</a></summary>
   <p>└ <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">What is Slate?</a>
