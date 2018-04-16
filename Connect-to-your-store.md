@@ -1,4 +1,4 @@
-Slate will need the API credentials from your Shopify store before you start developing which can be provided inside your project's [`.env` file]().
+Slate will need the API credentials from your Shopify store before you start developing. These credentials can be provided to Slate via your project's [`.env` file]().
 
 ## Finding your SLATE_THEME_ID
 
