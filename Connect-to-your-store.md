@@ -27,3 +27,7 @@ Create a new private app and copy the password:
 Assign the private app permissions to "Read and Write" for theme templates and theme assets:
 
 ![https://screenshot.click/17-09-owv1p-5lugl.png](https://screenshot.click/17-09-owv1p-5lugl.png)
+
+***
+
+*Next: [Start developing](https://github.com/Shopify/slate/wiki/Start-developing)*
