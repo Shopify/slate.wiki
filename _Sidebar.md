@@ -25,6 +25,7 @@
 
 <div><a href="https://github.com/Shopify/slate/wiki/Create-Slate-Theme">• Create Slate Theme</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Slate Tools">• Slate Tools</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Slate Tools">• Slate Analytics</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md"><strong>Contributing</strong></a></div>
