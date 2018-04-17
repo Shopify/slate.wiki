@@ -11,7 +11,6 @@
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Concepts">Concepts</a></strong></div>
   
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Slate themes</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Slate scripts</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Starter themes</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Development build</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Production build</a></div>
@@ -24,7 +23,8 @@
 
 <div><a href="https://github.com/Shopify/slate/wiki/Reference"><strong>Reference</strong></a></div>
 
-<div> <a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">- How to create a trusted local SSL certificate</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Create-Slate-Theme">- Create Slate Theme</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Slate Tools">- Slate Tools</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md"><strong>Contributing</strong></a></div>
