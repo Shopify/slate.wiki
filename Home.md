@@ -2,7 +2,7 @@
 
 # Slate v1
 
-Slate empowers developers of all skill levels to build quality Shopify themes. Slate guides developers by providing a tested workflow and opinionated development toolkit, while also accommodating more established developers through advanced configuration.
+Slate is a command line tool for developing Shopify Themes. It is designed to assist your development workflow and speed up the process of developing, testing, and deploying themes to Shopify.
 
 #### 🚀 [Get started with a new Slate project](https://github.com/Shopify/slate/wiki/Getting-Started)
 
