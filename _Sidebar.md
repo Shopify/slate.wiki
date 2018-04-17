@@ -3,28 +3,28 @@
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Getting-Started">Getting started</a></strong></div>
 
-<div> <a href="https://github.com/Shopify/slate/wiki/1.-Create-a-new-Slate-project">1. Create a new Slate project</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/2.-Connect-to-your-store">2. Connect to your store</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/3.-Start-developing">3. Start developing</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/1.-Create-a-new-Slate-project">1. Create a new Slate project</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/2.-Connect-to-your-store">2. Connect to your store</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/3.-Start-developing">3. Start developing</a></div>
 <div> </div>
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Concepts">Concepts</a></strong></div>
   
-<div> <a href="https://github.com/Shopify/slate/wiki/Slate-Themes">- Slate Themes</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/Starter-Themes">- Starter themes</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/The-Development-Build-Pipeline">- The Development Build　　Pipeline</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Production build</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Slate-Themes">- Slate Themes</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Starter-Themes">- Starter themes</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/The-Development-Build-Pipeline">- The Development Build Pipeline</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Production build</a></div>
 <div> </div>
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Guides">Guides</a></strong></div>
 
-<div> <a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">- How to create a trusted local   SSL certificate</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">- How to create a trusted local SSL certificate</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/wiki/Reference"><strong>Reference</strong></a></div>
 
-<div> <a href="https://github.com/Shopify/slate/wiki/Create-Slate-Theme">- Create Slate Theme</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/Slate Tools">- Slate Tools</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Create-Slate-Theme">- Create Slate Theme</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Slate Tools">- Slate Tools</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md"><strong>Contributing</strong></a></div>
