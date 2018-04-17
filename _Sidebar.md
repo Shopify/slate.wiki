@@ -10,15 +10,15 @@
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Concepts">Concepts</a></strong></div>
   
-<div><a href="https://github.com/Shopify/slate/wiki/Slate-Themes">● Slate Themes</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/Starter-Themes">● Starter themes</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/The-Development-Build-Pipeline">● The Development Build Pipeline</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Production build</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Slate-Themes">• Slate Themes</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Starter-Themes">• Starter themes</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/The-Development-Build-Pipeline">• The Development Build Pipeline</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/The-Production-Build-Pipeline">• The Production Build Pipeline</a></div>
 <div> </div>
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Guides">Guides</a></strong></div>
 
-<div><a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">- How to create a trusted local SSL certificate</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">• How to create a trusted local SSL certificate</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/wiki/Reference"><strong>Reference</strong></a></div>
