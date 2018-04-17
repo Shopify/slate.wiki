@@ -10,7 +10,6 @@
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Concepts">Concepts</a></strong></div>
   
-<div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- What is Slate?</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Slate themes</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Slate scripts</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Starter themes</a></div>
