@@ -12,7 +12,7 @@
   
 <div> <a href="https://github.com/Shopify/slate/wiki/Slate-Themes">- Slate Themes</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/Starter-Themes">- Starter themes</a></div>
-<div> <a href="https://github.com/Shopify/slate/wiki/The-Development-Build-Pipeline">- The Development Build 　　Pipeline</a></div>
+<div> <a href="https://github.com/Shopify/slate/wiki/The-Development-Build-Pipeline">- The Development Build　　Pipeline</a></div>
 <div> <a href="https://github.com/Shopify/slate/wiki/What-is-Slate">- Production build</a></div>
 <div> </div>
 
