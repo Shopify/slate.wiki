@@ -12,8 +12,9 @@
   
 <div><a href="https://github.com/Shopify/slate/wiki/Slate-Themes">• Slate Themes</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Starter-Themes">• Starter themes</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/The-Development-Build-Pipeline">• The Development Build Pipeline</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/The-Production-Build-Pipeline">• The Production Build Pipeline</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Local-development-assets-server">• Local development assets server</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Local-SASS-compilation">• Local SASS compilation</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Minification">• Minification</a></div>
 <div> </div>
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Guides">Guides</a></strong></div>
