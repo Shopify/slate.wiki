@@ -15,7 +15,7 @@
 <div><a href="https://github.com/Shopify/slate/wiki/Local-development-assets-server">• Local development assets server</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Local-SASS-compilation">• Local SASS compilation</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Theme-linting">• Theme linting</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/Asset-minification">• Asset-minification</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Asset-minification">• Asset minification</a></div>
 <div> </div>
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Guides">Guides</a></strong></div>
