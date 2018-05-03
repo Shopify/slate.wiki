@@ -1,0 +1,1 @@
+Slate configuration is available via the `slate.config.js` file.
