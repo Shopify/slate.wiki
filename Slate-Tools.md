@@ -1,35 +1,34 @@
-Slate Tools provides developers with a sophisticated development experience to build top-notch themes.
+Slate Tools provides a sophisticated development experience enabling users to build top-notch Shopify themes.
 
-## Not Global
+## Commands
 
-There are [various compelling reasons](https://www.smashingmagazine.com/2016/01/issue-with-global-node-npm-packages/) why we should not rely on global npm packages.
+The following is a list of all available API commands for Slate Tools:
 
-To have access to Slate's CLI commands, you then have three options:
+### start
+Compiles your local theme files into a `dist` directory, uploads these files to your remote Shopify store and finally boots up a local Express server that will serve most of your assets (i.e. CSS and JavaScript) from `https://localhost:8080`.
 
-* In the terminal, append the path to your local package to the command like so: `./node_modules/.bin/slate-tools command`
-* Use [npx](https://medium.com/@maybekatz/introducing-npx-an-npm-package-runner-55f7d4bd282b): `npx slate-tools command`
-* In the `package.json` file, you can create yarn/npm scripts to proxy the commands, like this:
+#### Usage
+```
+slate-tools start [--env=my-custom-env-name] [--skipPrompts] [--skipFirstDeploy]
+```
 
-  ```
-  scripts: {
-    xxx: 'slate-tools command',
-    ...
-  }
+#### Options
 
-  // In the terminal:
-  // yarn xxx --someflag
-  ```
+| Option | Description |
+| --- | --- |
+| `--env` | Targets a custom environment file. Setting `--env=production` would use the `.env.production` file. |
+| `--skipPrompts` | Skips all prompts. This is especially useful when using Slate Tools with continuous integration tools. |
+| `--skipFirstDeploy` | Skips the file upload sequence and simply boots up the local Express server. |
 
-## API Commands
+### zip
+Compiles the contents of the `dist` directory and creates a ZIP file in the root of the project.
 
-Here are the available API commands for Slate:
+#### Usage
+```
+slate-tools zip
+```
 
-### `start [--env=my-custom-env-name] [--skipPrompts]`
-
-* Starts the webpack-dev-server, deploys a first build to Shopify and launches the theme preview site
-* Will serve assets on `https://localhost:8080`
-* (Optional) You can pass it an environment as a flag; e.g. `--env=my-custom-env-name` would look for `.env.my-custom-env-name` file
-* (Optional) You can skip all prompts using the `--skipPrompts` flag. This is especially useful when using Slate Tools in CI.
+***
 
 ### `build`
 
@@ -71,3 +70,23 @@ If, for some reason, one file should not be picked up by Webpack, you can escape
 ### How to make HMR-compliant code
 
 To be able to use some sweet sweet HMR in your flow, you either need to use a framework that supports it (e.g. React, Vue, etc.) or modify your JS modules to be HMR-compatible. More info on how to do that [here](http://andrewhfarmer.com/webpack-hmr-tutorial/#part-2-code-changes).
+
+## Not Global
+
+There are [various compelling reasons](https://www.smashingmagazine.com/2016/01/issue-with-global-node-npm-packages/) why we should not rely on global npm packages.
+
+To have access to Slate's CLI commands, you then have three options:
+
+* In the terminal, append the path to your local package to the command like so: `./node_modules/.bin/slate-tools command`
+* Use [npx](https://medium.com/@maybekatz/introducing-npx-an-npm-package-runner-55f7d4bd282b): `npx slate-tools command`
+* In the `package.json` file, you can create yarn/npm scripts to proxy the commands, like this:
+
+  ```
+  scripts: {
+    xxx: 'slate-tools command',
+    ...
+  }
+
+  // In the terminal:
+  // yarn xxx --someflag
+  ```
