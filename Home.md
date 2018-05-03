@@ -1,6 +1,4 @@
-![image](https://user-images.githubusercontent.com/4837696/37715098-84a21cb4-2cf1-11e8-8d06-f60055955786.png)
-
-# Slate v1
+![image](https://user-images.githubusercontent.com/4837696/39584295-1481b80e-4ec0-11e8-9fae-f57a442ede7f.jpg)
 
 Slate is a command line tool for developing Shopify Themes. It is designed to assist your development workflow and speed up the process of developing, testing, and deploying themes to Shopify.
 
