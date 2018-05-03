@@ -8,14 +8,14 @@ Slate is a command line tool for developing Shopify Themes. It is designed to as
 
 * Dependency management via [Webpack](https://webpack.js.org/)
 * ES6+ support via [Babel](https://babeljs.io/)
-* [Local Development Assets Server](#local-development-assets-server)
-* [SASS compilation with vendor prefixing and Liquid](#sass-compilation-with-vendor-prefixing-and-liquid)
-* [Theme Linting](#theme-linting)
-* [Custom Starting Points](#custom-starting-points)
-* [Multiple API Credentials](#multiple-api-credentials)
+* [Local development asset server](https://github.com/Shopify/slate/wiki/Local-development-asset-server)
+* [Local SASS compilation](https://github.com/Shopify/slate/wiki/Local-SASS-compilation)
+* [Theme Linting](https://github.com/Shopify/slate/wiki/Theme-linting)
+* [Starter Themes](https://github.com/Shopify/slate/wiki/Starter-Themes)
+* [Deploy Environments](https://github.com/Shopify/slate/wiki/Deploy-environments)
 * [Safe watch and deploy](#safe-watch-and-deploy)
-* [Optimized production build pipeline](#optimized-production-build)
-* [Configuration via slate.config.js](#configuration-via-slate.config.js)
+* [Asset minification](https://github.com/Shopify/slate/wiki/Asset-minification)
+* [Configuration via slate.config.js](https://github.com/Shopify/slate/wiki/Slate-Config)
 
 ### Guides
 
