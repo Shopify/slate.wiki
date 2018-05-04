@@ -91,7 +91,7 @@ import Foo from './modules/foo'
 
 `src/assets/static`
 
-Sometimes you need the ability to upload unmodified files to the Shopify server. This is where the `vendors` directory comes in. Any files placed inside this directory will be uploaded, as-is, to Shopify. To reference them in your `.liquid` files, you'll want to [ensure Webpack doesn't parse your liquid filters](https://github.com/Shopify/slate/tree/1.x/packages/slate-tools#how-to-prevent-webpack-from-parsing-some-liquid-methods-and-filters) when referencing those files.
+Sometimes you need the ability to upload unmodified files to the Shopify server. This is where the `static` directory comes in. Any files placed inside this directory will be uploaded, as-is, to Shopify. To reference them in your `.liquid` files, you'll want to [ensure Webpack doesn't parse your liquid filters](https://github.com/Shopify/slate/tree/1.x/packages/slate-tools#how-to-prevent-webpack-from-parsing-some-liquid-methods-and-filters) when referencing those files.
 
 This special directory can be useful for files added by plugins you've installed, or for when you need to construct an image URL in Liquid.
 
