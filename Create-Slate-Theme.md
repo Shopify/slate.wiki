@@ -25,8 +25,8 @@ npx create-slate-theme my-new-theme
 
 | Options | Description |
 | --- | --- |
-| `skipInstall` | Skips installing theme dependencies which greatly speeds up overall setup time. |
-| `ssh` | Uses SSH, instead of HTTPS, when cloning a theme to your local directory. |
+| `--skipInstall` | Skips installing theme dependencies which greatly speeds up overall setup time. |
+| `--ssh` | Uses SSH, instead of HTTPS, when cloning a theme to your local directory. |
 
 ## Custom starting point
 
