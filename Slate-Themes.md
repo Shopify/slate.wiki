@@ -16,9 +16,9 @@ Once Slate has created the scaffolding of your project, it will have the followi
     │   ├── fonts
     │   ├── images
     │   ├── scripts [8]
-    │   └── styles [9]
-    │   └── svg [10]
-    │   └── vendors [11]
+    │   ├── static [9]
+    │   ├── styles [10]
+    │   └── svg [11]
     ├── config [12]
     ├── layout [12]
     ├── locales [12]
@@ -87,7 +87,15 @@ import Foo from './modules/foo'
 // const Bar = require('./modules/bar') is also available if that's your jam!
 ```
 
-#### [9] Sass and CSS Files
+#### [9] Static
+
+`src/assets/static`
+
+Sometimes you need the ability to upload unmodified files to the Shopify server. This is where the `vendors` directory comes in. Any files placed inside this directory will be uploaded, as-is, to Shopify. To reference them in your `.liquid` files, you'll want to [ensure Webpack doesn't parse your liquid filters](https://github.com/Shopify/slate/tree/1.x/packages/slate-tools#how-to-prevent-webpack-from-parsing-some-liquid-methods-and-filters) when referencing those files.
+
+This special directory can be useful for files added by plugins you've installed, or for when you need to construct an image URL in Liquid.
+
+#### [10] Sass and CSS Files
 
 `src/assets/styles`
 
@@ -101,7 +109,7 @@ import '../sass/index.scss';
 
 Liquid variables are accesible in `.css`, `.scss`, and `.sass` files via CSS Custom Properties that are declared in the `snippets/css-variables.liquid`. For more information, visit the [Slate Docs](https://github.com/Shopify/slate/tree/1.x).
 
-#### [10] SVGs
+#### [11] SVGs
 
 `src/assets/svg`
 
@@ -110,14 +118,6 @@ On build, Slate moves all SVGs in this folder to the `snippets/` folder and rena
 ```
 {% include 'icon-shopify' %}
 ```
-
-#### [11] Vendors
-
-`src/assets/vendors`
-
-Sometimes you need the ability to upload unmodified files to the Shopify server. This is where the `vendors` directory comes in. Any files placed inside this directory will be uploaded, as-is, to Shopify. To reference them in your `.liquid` files, you'll want to [ensure Webpack doesn't parse your liquid filters](https://github.com/Shopify/slate/tree/1.x/packages/slate-tools#how-to-prevent-webpack-from-parsing-some-liquid-methods-and-filters) when referencing those files.
-
-This special directory can be useful for files added by plugins you've installed, or for when you need to construct an image URL in Liquid.
 
 #### [12] Shopify Required
 
