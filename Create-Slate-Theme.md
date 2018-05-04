@@ -1,4 +1,6 @@
-The `create-slate-theme` package allows you to create a new Slate project with a single command. We recommend using either [`yarn create`](https://yarnpkg.com/lang/en/docs/cli/create/) or [`npx`](https://medium.com/@maybekatz/introducing-npx-an-npm-package-runner-55f7d4bd282b) to create a new Slate project:
+The `create-slate-theme` package allows you to create a new Slate project with a single command. We recommend using either [`yarn create`](https://yarnpkg.com/lang/en/docs/cli/create/) or [`npx`](https://medium.com/@maybekatz/introducing-npx-an-npm-package-runner-55f7d4bd282b) to create a new Slate project.
+
+#### Usage
 
 ```
 yarn create slate-theme my-new-theme
@@ -18,6 +20,8 @@ npx create-slate-theme my-new-theme
 >npm install -g create-slate-theme
 >create-slate-theme my-new-theme
 >```
+
+#### Options
 
 | Options | Description |
 | --- | --- |
