@@ -19,6 +19,11 @@ npx create-slate-theme my-new-theme
 >create-slate-theme my-new-theme
 >```
 
+| Options | Description |
+| --- | --- |
+| `skipInstall` | Skips installing theme dependencies which greatly speeds up overall setup time. |
+| `ssh` | Uses SSH, instead of HTTPS, when cloning a theme to your local directory. |
+
 ## Custom starting point
 
 The default Slate theme is generated from [`Shopify/starter-theme`](https://github.com/Shopify/starter-theme); Shopify's opinionated starting point for developing Shopify themes. However, you're not forced to create a new project with Shopify's Starter Theme!
@@ -52,13 +57,3 @@ yarn create slate-theme my-new-theme thomas/way-more-clever-starter-theme
 ```
 
 See [custom starter themes](https://github.com/Shopify/slate/wiki/Starter-themes) for more information on how you can generate a new project from other sources and even contribute your very own to the Slate community!
-
-## Options
-
-`--skipInstall`
-
-Skips installing theme dependencies which greatly speeds up overall setup time.
-
-`--ssh`
-
-Uses SSH, instead of HTTPS, when cloning a theme to your local directory.
