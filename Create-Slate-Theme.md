@@ -10,8 +10,6 @@ or
 npx create-slate-theme my-new-theme
 ```
 
-<img src="https://user-images.githubusercontent.com/991693/39583338-decd3848-4ebd-11e8-9cbc-45162378cd4b.gif">
-
 ###
 
 >**Note**: If you prefer to use NPM, you will need to install `create-slate-theme` globally before creating a new project:
