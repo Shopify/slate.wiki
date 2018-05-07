@@ -1,6 +1,6 @@
 Slate themes follow a predetermined file structure. Several of the files listed are optional and can be omitted from your project. However, [Starter Theme](https://github.com/Shopify/starter-theme/), the default starting point when generating a new theme with Slate, will include all files.
 
-Your Slate project consists of the following file structure:
+A Slate project consists of the following file structure:
 
 ### File structure
 
