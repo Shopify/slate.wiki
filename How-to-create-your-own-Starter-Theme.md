@@ -43,7 +43,7 @@ In order to start working on your local machine, first you will need to [connect
 
 #### Required files and folders
 
-In order to successfully compile your theme with Slate and upload it to Shopify, you need to ensure the list of mandatory files and folders are there. We encourage you to take a look at the [Shopify help page](https://github.com/Shopify/slate/wiki/Slate-Themes#12-shopify-required) to view the complete list of required files and folders.
+In order to successfully compile your theme with Slate and upload it to Shopify, you need to ensure the list of mandatory files and folders are there. We encourage you to take a look at the [Shopify's required files and folder](https://github.com/Shopify/slate/wiki/Slate-Themes#12-shopify-required-files-and-folders) to view the complete list of required files and folders.
 
 #### Create a GitHub repository
 
