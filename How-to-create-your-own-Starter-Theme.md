@@ -61,4 +61,4 @@ Where `tobi/custom-starter-theme` would reference as {username}/{repository}
 
 ### Contributing to the community
 
-Don’t forget to add your new starter theme to the list of community themes on [the Starter Themes page of the Slate wiki](https://github.com/Shopify/slate/wiki/Starter-Themes)!
+Don’t forget to add your new starter theme to the list of community themes on [the Starter Themes page of the Slate wiki](https://github.com/Shopify/slate/wiki/Starter-Themes#community-starter-themes)!
