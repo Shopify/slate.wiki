@@ -7,11 +7,11 @@ Shopify Themes use [an extended version of Liquid](https://help.shopify.com/them
 
 Rendering Shopify Liquid locally in a reliable manor is currently not possible due to the following realities:
 
-1. The code for all Shopify Liquid features is written in Ruby and is tightly coupled to our databases and servers. In its current state, it would extremely difficult for us to package this code as an independent library and share it without exposing Shopify's private internal workings. 
+1. The code for all Shopify Liquid features is written in Ruby and is tightly coupled to our databases and servers. In its current state, it would be extremely difficult for us to package this code as an independent library and share it without exposing Shopify's private internal workings. 
 
-2. Shopify Liquid is extended as we release new features, which means it is constantly changing. If we had a separate, local-development Shopify Liquid renderer, we would need duplicate any new logic which means twice as much work and more potential for error.
+2. Shopify Liquid is extended as we release new features, which means it is constantly changing. If we had a separate, local-development Shopify Liquid renderer, we would need to duplicate any new logic which means twice as much work and more potential for error.
 
-Because it is currently not possible to render Shopify Liquid locally in a reliable manor, Slate relies on Shopify servers to do the work so you can preview your changes as you develop. **This means that any changes you make while developing with Slate will be deployed to the theme you have specified**.
+Because it is currently not possible to render Shopify Liquid locally in a reliable manner, Slate relies on Shopify servers to do the work so you can preview your changes as you develop. **This means that any changes you make while developing with Slate will be deployed to the theme you have specified**.
 
 We realize that that deploying to Shopify servers introduces a level of risk while developing, such as possibly overwriting files on your live theme or erasing Theme Editor customizations. 
 
