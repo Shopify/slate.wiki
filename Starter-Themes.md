@@ -1,4 +1,4 @@
-Slate v1 introduces the concept of Starter Themes, a theme that is specifically structures to be used as a starting point for a new project. Ideally, a Starter Theme contains everything a team or individual needs when producing a theme, including solutions to common problems, 3rd party libraries, and helpful reminders.
+Slate v1 introduces the concept of Starter Themes, a theme that is specifically structured to be used as a starting point for a new project. Ideally, a Starter Theme contains everything a team or individual needs when producing a theme, including solutions to common problems, 3rd party libraries, and helpful reminders.
 
 By default, Slate generates a new project using the [Shopify Starter Theme](https://github.com/Shopify/starter-theme). This theme represents the opinionated and preferred starting point for the Shopify Themes Team. 
 
