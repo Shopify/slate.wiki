@@ -33,10 +33,10 @@ openssl req \
 
 5. In the side navigation column of the Keychain Access app, click the **Certificates** category and then double click the `localhost` certificate from the list of certificates.
 
-6. A window will open. Inside the window, click the `> Trust` accordian toggle.
+6. A window will open. Inside the window, click the `Trust >` accordion toggle.
 
 7. Change the `Secure Socket Layer (SSL)` setting to `Always Trust`.
 
-8. Click the `x` in the top left corner of the window. You will be be prompted if you wish to save your changes. Save your changes.
+8. Close the window and you will be prompted to save your changes. Save your changes.
 
-9. Your device should now always trust `https://localhost`
+9. Your device should now always trust `https://localhost`!
