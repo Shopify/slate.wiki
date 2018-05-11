@@ -1,8 +1,8 @@
-Slate uses a local express server and serve most of your assets from `https://localhost:8080`. It's a good idea to create a trusted SSL certificate on your device so localhost assets served via `https` are never blocked.
+Slate uses a local Express server that serves most of your assets from `https://localhost:8080`. It's a good idea to create a trusted SSL certificate on your device so the assets, served via `https`, are never blocked.
 
-> ⓘ The below steps probably only work in MacOS.
+> ⓘ The below steps only work in macOS.
 
-1. Copy and paste the command below into your terminal to navigate to your home directory, create a folder called `.localhost_ssl`, and then navigate to that folder:
+1. Copy and paste the command below into your terminal to navigate to your home directory, create a folder called `.localhost_ssl`, and navigate to that folder:
 
 ```
 cd && mkdir .localhost_ssl && cd .localhost_ssl
@@ -27,16 +27,16 @@ openssl req \
     -days 3650
 ```
 
-3. Open the current folder by entering `open .` in your terminal, and then double-click on the `server.crt` file.
+3. Open the current folder by entering `open .` in your terminal, and double-click on the `server.crt` file.
 
-4. The Keychain Access app should open. Click `Add Certificate`.
+4. The Keychain Access app will open. Click `Add Certificate`.
 
-5. In the side navigation column of the Keychain Access app, click the **Certificates** category and then double click the `localhost` certificate from the list of certificates.
+5. In the side navigation column of the Keychain Access app, in the `Category` panel, click `Certificates` and double click the `localhost` certificate from the list of certificates that was just created.
 
-6. A window will open. Inside the window, click the `Trust >` accordion toggle.
+6. Once the window has opened, open the `Trust` accordion panel.
 
-7. Change the `Secure Socket Layer (SSL)` setting to `Always Trust`.
+7. Update the `Secure Sockets Layer (SSL)` value to `Always Trust`.
 
-8. Close the window and you will be prompted to save your changes. Save your changes.
+8. Close the window and you will be prompted to input your password to save your changes.
 
-9. Your device should now always trust `https://localhost`!
+9. Your device is now all set up to trust `https://localhost`!
