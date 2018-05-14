@@ -2,10 +2,11 @@ This section will help you get started with developing themes with Slate. Creati
 
 These steps include:
 
-1. [Create a new Slate project](https://github.com/Shopify/slate/wiki/1.-Create-a-new-Slate-project)
-2. [Connect to your store](https://github.com/Shopify/slate/wiki/2.-Connect-to-your-store)
-3. [Start developing](https://github.com/Shopify/slate/wiki/3.-Start-developing)
+1. [System requirements](https://github.com/Shopify/slate/wiki/1.-System-requirements)
+2. [Create a new Slate project](https://github.com/Shopify/slate/wiki/2.-Create-a-new-Slate-project)
+3. [Connect to your store](https://github.com/Shopify/slate/wiki/3.-Connect-to-your-store)
+4. [Start developing](https://github.com/Shopify/slate/wiki/4.-Start-developing)
 
 ***
 
-*Next: [Create a new Slate project](https://github.com/Shopify/slate/wiki/1.-Create-a-new-Slate-project)*
+*Next: [System requirements](https://github.com/Shopify/slate/wiki/1.-System-requirements)*
