@@ -13,7 +13,7 @@ In order to take advantage of template and layout bundles, your Slate project's 
    └── templates
 ```
 
-On build, Slate will look each file in the `scripts/layout` and `scripts/templates` folders and see if there is a matching file in the `src/layout` and `src/templates` folders. If there is a match, a template or layout bundle is created for that match.
+On build, Slate will look for each file in the `scripts/layout` and `scripts/templates` folders and see if there is a matching file in the `src/layout` and `src/templates` folders. If there is a match, a template or layout bundle is created for that match.
 
 Let's take a look at an example file structure and explore how Slate matches files to create bundles:
 
@@ -35,7 +35,7 @@ Let's take a look at an example file structure and explore how Slate matches fil
        └── product.liquid
 ```
 
-In the example above, we have some typical files and folders you might find within a Slate project. We have our main layout file (`theme.liquid`), some template files (`collection.liquid`, `index.liquid`, and `product.liquid`), and various JS files within our `scripts/` folder.
+In the example above, we have a few standard files and folders you might expect to find in a Slate project. We have our main layout file (`theme.liquid`), three template files (`collection.liquid`, `index.liquid`, and `product.liquid`), and various JS files within our `scripts/` folder.
 
 Upon calling `slate-tools build`, Slate will look for matching template and layout files inside the `scripts/` folder and generate the following JS bundles:
 
@@ -43,7 +43,7 @@ Upon calling `slate-tools build`, Slate will look for matching template and layo
 - `template.index.js`: Both `index.liquid` and `index.js` exist.
 - `template.product.js`: Both `product.liquid` and `product.js` exist. 
 
-Note that the follow bundles **are not** generated:
+Note that the following bundles **are not** generated:
 
 - `layout.password.js`: Slate cannot find a `layout/product.liquid` file.
 - `template.collection.js`: Slate cannot find a `scripts/templates/collection.js` file.
@@ -92,13 +92,15 @@ The following imports would generate the following files:
 - layout.theme.css.liquid
 - template.product.css.liquid
 
-> Unlike JS, we are unable to split shared dependencies between template and layout styles. If you're not careful, this could mean that you users will end up downloading the same styles more then once. Make sure to keep this in mind!
+> Unlike JS, we are unable to split shared dependencies between template and layout styles. If you're not careful, this could mean that your users will end up downloading the same styles more than once. Make sure to keep this in mind!
 
 ## Including generated bundles in your theme
 
-Now that you have template and layout bundles with shared dependency chunking, you'll notice that there are a lot of JS files in your compiled Slate project (found in the `dist` folder). It would be pretty tedious to code and manage all the `<script>` tags for each of these assets, so let Slate handle it!
+Now that you have template and layout bundles with shared dependency chunking, you'll notice that there are a lot of JS files in your compiled Slate project (found in the `dist` folder). It would be pretty tedious to code and manage all the `<script>` tags for each of these assets. So let's have Slate handle this!
 
-Slate generates `script-tags.liquid` and `styles-tags.liquid` snippets which include `<script>` and `<link>` tags needed for each bundle. These snippets also include all the liquid logic needed to selectively load these bundles based on the current template and layout. All you need to do is include these snippets in your layout files. For example, here is what you would include in your `layout/theme.liquid`
+Slate generates `script-tags.liquid` and `styles-tags.liquid` snippets which include `<script>` and `<link>` tags needed for each bundle. These snippets also include all the liquid logic needed to selectively load these bundles based on the current template and layout. All you need to do is include these snippets in your layout files.
+
+For example, here is what you would include in your `layout/theme.liquid`:
 
 ```
 {% include 'style-tags' %}
