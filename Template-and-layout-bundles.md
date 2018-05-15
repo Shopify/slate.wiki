@@ -45,7 +45,7 @@ Upon calling `slate-tools build`, Slate will look for matching template and layo
 
 Note that the following bundles **are not** generated:
 
-- `layout.password.js`: Slate cannot find a `layout/product.liquid` file.
+- `layout.password.js`: Slate cannot find a `layout/password.liquid` file.
 - `template.collection.js`: Slate cannot find a `scripts/templates/collection.js` file.
 
 ## Shared JS dependencies chunking
