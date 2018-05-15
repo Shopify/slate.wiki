@@ -6,9 +6,9 @@ In order to take advantage of template and layout bundles, your Slate project's 
 ```
 └── src
    ├── assets
-       ├── scripts
-           ├── layout
-           └── templates
+   │   └── scripts
+   │       ├── layout
+   │       └── templates
    ├── layout
    └── templates
 ```
