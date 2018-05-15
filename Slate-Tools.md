@@ -11,14 +11,11 @@ The following is a list of all available API commands for Slate Tools:
 - [start](#start)
 - [zip](#zip)
 
----
 ### build
 Builds a production-ready version of the theme by compiling the files into the `dist` folder.
 ```
 slate-tools build
 ```
-
----
 
 ### deploy
 Compiles the theme and uploads the `dist` folder to the Shopify store.
@@ -33,8 +30,6 @@ slate-tools deploy [--env=my-custom-env-name] [--skipPrompts] [--replace]
 | `--skipPrompts` | Skips all prompts. This is especially useful when using Slate Tools with continuous integration tools |
 | `--replace` | By default, the deploy command updates any existing files, and adds any new files to your Shopify store's theme. Use this flag to replace all files on your theme with those of your Slate project. This will delete all files from your Shopify theme which are not in your Slate project |
 
----
-
 ### format
 Formats the theme code according to the rules declared in the `.eslintrc` and `.stylelintrc` files. By default, it uses [ESLint Fix](https://eslint.org/docs/user-guide/command-line-interface#--fix) to format JS files, [Stylelint Fix](https://stylelint.io/user-guide/faq/#how-do-i-automatically-fix-stylistic-violations) to format CSS files and [Prettier](https://github.com/prettier/prettier) to format JSON files.
 
@@ -48,8 +43,6 @@ slate-tools format [--scripts] [--styles] [--json]
 | `--styles` | Runs linting only on style files |
 | `--locales` | Runs linting only on locales files |
 
----
-
 ### lint
 
 ```
@@ -61,8 +54,6 @@ slate-tools lint [--scripts] [--styles] [--locales]
 | `--scripts` | Runs linting only on script files |
 | `--styles` | Runs linting only on style files |
 | `--json` | Runs linting only on json files |
-
----
 
 ### start
 Compiles your local theme files into a `dist` directory, uploads these files to your remote Shopify store and finally boots up a local Express server that will serve most of your assets (i.e. CSS and JavaScript) from `https://localhost:8080`.
@@ -76,8 +67,6 @@ slate-tools start [--env=my-custom-env-name] [--skipPrompts] [--skipFirstDeploy]
 | `--env` | Targets a custom environment file. Setting `--env=production` would use the `.env.production` file |
 | `--skipPrompts` | Skips all prompts. This is especially useful when using Slate Tools with continuous integration tools |
 | `--skipFirstDeploy` | Skips the file upload sequence and simply boots up the local Express server |
-
----
 
 ### zip
 Compiles the contents of the `dist` directory and creates a ZIP file in the root of the project.
