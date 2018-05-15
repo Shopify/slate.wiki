@@ -1,6 +1,9 @@
 <div><strong><a href="https://github.com/Shopify/slate/wiki">Home</a></strong></div>
 <div> </div>
 
+<div><strong><a href="https://github.com/Shopify/slate/wiki/About">About</a></strong></div>
+<div> </div>
+
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Getting-Started">Getting started</a></strong></div>
 <div><a href="https://github.com/Shopify/slate/wiki/1.-System-requirements">1. System requirements</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/2.-Create-a-new-Slate-project">2. Create a new Slate project</a></div>
