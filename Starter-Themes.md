@@ -19,4 +19,4 @@ yarn create slate-theme my-new-theme my-old-theme/
 
 You can share your customized Starter Theme with the community by publishing your own starter theme to Github. Add a link to your Starter Theme in the list below for others to see!
 
-- [Shopify Skeleton Theme](https://github.com/shopify/skeleton-theme) - A barebones ☠️ Starter Theme with the absolute minimum needed to compile with Slate and upload to Shopify.
+- [Shopify Skeleton Theme](https://github.com/shopify/skeleton-theme) - A barebones ☠️starter theme with the required files needed to compile with Slate and upload to Shopify.
