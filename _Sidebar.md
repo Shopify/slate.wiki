@@ -16,7 +16,7 @@
 <div><a href="https://github.com/Shopify/slate/wiki/Slate-themes">• Slate themes</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Starter-Themes">• Starter themes</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Local-development">• Local development</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/Local-SASS-compilation">• Local SASS compilation</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Styles-with-Liquid">• Styles with Liquid</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Theme-linting">• Theme linting</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Template-and-layout-bundles">• Template and layout bundles</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Asset-minification">• Asset minification</a></div>
