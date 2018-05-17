@@ -1,0 +1,50 @@
+Styling Shopify themes has always been inherently more complex then a typical web project thanks to the need to combine styling languages with Liquid. The complexity only grows worse when using compiled styling languages like SASS, since including Liquid in SASS results in invalid syntax.
+
+## Basics of Liquid styles
+
+Liquid is required in your styles if you want your theme to be customizable via the Online Store Editor. For example, if you wanted the background colour of your theme to be customizable, you could add a setting in your settings_schema.json and then use the value of that setting in your stylesheet. If you were using a vanilla CSS, it might look something like the following:
+
+*styles.css.liquid*
+```
+body {
+  background-color: {{ settings.colors.body_background }}
+}
+```
+
+In order for Shopify compute the Liquid values inside a stylesheet, you must give the stylesheet a `.liquid` extension. When a `.css.liquid` is uploaded to the assets folder of your theme on Shopify servers, the liquid values are populated and a `.css` stylesheet is made available. For example, if you were to upload a `styles.css.liquid` file, you could include it in your theme with `<link type="text/css" href="{{ 'styles.css' | asset_url }}" rel="stylesheet">` tag.
+
+## Liquid SASS
+
+Similar to `css.liquid` stylesheets, if theme developers want to include Liquid directly in SASS  (`.scss.liquid` files), those stylesheets can only be compiled on Shopify servers. This is because using Liquid in SASS results in invalid SASS syntax that local SASS compilers cannot parse.
+
+## Liquid with CSS custom properties
+
+Slate introduces a new way of handling styles made possible through CSS Custom Properties. CSS Custom Properties are the perfect mechanism to link stylesheets to Theme Editor Liquid settings. They allow you you to write valid CSS that plays well with build tools like SASS and PostCSS. CSS custom properties are also supported in all modern browsers, so never been a better time to 
+
+When local SASS compilation is combined with Slate's Local Development Assets Server, style changes are instantly injected into the page, without waiting for Shopify servers, resulting in a lightning fast development experience.
+
+To support legacy browsers, Slate includes a transpiler that replaces CSS Variables with matching Liquid Variables as a last step in the production `build` script.
+
+For an example, take a look at `Shopify/starter-theme` or contine reading below:
+
+- We define all of our CSS Variables in a snippet called `css-variables.liquid` which is included in the `<head>` of the `theme.liquid file`.
+
+- We create each variable like so, using CSS Custom Properties as described above:
+
+```html
+<style>
+  :root {
+    --color-primary: {{ settings.color_primary }};
+    --color-body-text: {{ settings.color_body_text }}
+    --color-main-background: {{ settings.color_main_bg }};
+  }
+</style>
+```
+- What we did here is create a CSS Custom Variable which is tied to the value from the theme editor (that the client can change). This way we can access these variables in our .scss files:
+
+```scss
+$color-primary: var(--color-primary);
+$color-body: var(--color-main-background);
+```
+
+- In doing so, we successfully linked up the values from the Shopify Theme Editor to our .scss files without the need of using the `.scss.liquid` files.
