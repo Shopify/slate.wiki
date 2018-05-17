@@ -1,4 +1,4 @@
-Styling Shopify themes has always been inherently more complex then a typical web project thanks to the need to combine styling languages with Liquid. The complexity only grows worse when using compiled styling languages like SASS, since including Liquid in SASS results in invalid syntax.
+Styling Shopify themes has always been inherently more complex then a typical web project thanks to the common need to combine styling languages with Liquid. The complexity only grows worse when using compiled styling languages like SASS, since including Liquid in SASS results in invalid syntax.
 
 ## Basics of Liquid styles
 
