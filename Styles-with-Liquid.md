@@ -15,7 +15,11 @@ In order for Shopify compute the Liquid values inside a stylesheet, you must giv
 
 ## Liquid SASS
 
-Similar to `css.liquid` stylesheets, if theme developers want to include Liquid directly in SASS  (`.scss.liquid` files), those stylesheets can only be compiled on Shopify servers. This is because using Liquid in SASS results in invalid SASS syntax that local SASS compilers cannot parse.
+Similar to `css.liquid` stylesheets, if theme developers want to include Liquid directly in SASS  (`.scss.liquid` files), those stylesheets need to be compiled on Shopify servers. This is because using Liquid in SASS results in invalid SASS syntax that local SASS compilers cannot parse.
+
+Lucky for developers, Shopify has a SASS compiler built into the platform. When a `.scss.liquid` is uploaded to the assets folder of your theme on Shopify servers, the liquid values are populated and a `scss.css` stylesheet is made available. For example, if you were to upload a `styles.scss.liquid` file, you could include it in your theme with `<link type="text/css" href="{{ 'styles.scss.css' | asset_url }}" rel="stylesheet">` tag.
+
+> **Note:** Shopify is using a forked version of Sass v3.2 which does not support importing partial Sass files with the @import directive. This may cause some issues when trying to work with 3rd party SASS libraries.
 
 ## Liquid with CSS custom properties
 
