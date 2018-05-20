@@ -35,7 +35,7 @@ A Slate project consists of the following file structure:
 
 Starter Theme comes with [Babel](https://babeljs.io/) preconfigured with [`shopify/babel-preset-shopify`](https://github.com/Shopify/babel-preset-shopify). You can modify this config file based on your project requirements, or remove it completely if you do not wish to take advantage of ES6+ transpilation for legacy browser support
 
-#### 1. Shopify API environment variables
+#### 2. Shopify API environment variables
 
 `.env`
 
