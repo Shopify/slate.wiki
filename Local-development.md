@@ -23,9 +23,9 @@ Slate uses [deploy environments](https://github.com/Shopify/slate/wiki/Deploy-en
 
 ## Prompt if deploying settings_data.json
 
-The settings_data.json file is used to keep track of any changes you've made to your theme in the Shopify Theme Editor. It is not uncommon for the settings_data.json file in your Slate project to become out of sync with the setting_data.json file on your store. When this happens and you deploy your Slate project, your store's settings_data.json will be overwritten with the version inside your Slate project. This can result in losing changes you've made in the Theme Editor.
+The settings_data.json file is used to keep track of any changes you've made to your theme in the Shopify Theme Editor. It is not uncommon for the `settings_data.json` file in your Slate project to become out of sync with the `setting_data.json` file on your store. When this happens and you deploy your Slate project, your store's `settings_data.json` will be overwritten with the version inside your Slate project. This can result in losing changes you've made in the Theme Editor.
 
-Slate will detect if you are about to upload settings_data.json, and prompt you to confirm your action and the potential for overwriting out-of-sync changes.
+Slate will detect if you are about to upload `settings_data.json`, and prompt you to confirm your action and the potential for overwriting out-of-sync changes.
 
 ## Local development asset server
 Slate v1.0 introduces a local server which compiles and serves theme assets locally. By serving assets locally, developers don't need to wait for assets to be uploaded to Shopify servers to see the changes they are making. When combined with Hot Module Reloading, developers see changes in their code reflected almost instantly.
