@@ -56,7 +56,7 @@ slate-tools lint [--scripts] [--styles] [--locales]
 | `--json` | Runs linting only on json files |
 
 ### start
-Compiles your local theme files into a `dist` directory, uploads these files to your remote Shopify store and finally boots up a local Express server that will serve most of your assets (i.e. CSS and JavaScript) from `https://localhost:8080`.
+Compiles your local theme files into a `dist` directory, uploads these files (Liquid and JSON only) to your remote Shopify store and finally boots up a local Express server that will serve most of your assets (i.e. CSS and JavaScript) from `https://localhost:8080`.
 
 ```
 slate-tools start [--env=my-custom-env-name] [--skipPrompts] [--skipFirstDeploy]
