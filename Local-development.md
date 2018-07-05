@@ -5,7 +5,7 @@ Liquid is a templating language created by Shopify and written in Ruby. It is no
 
 Shopify Themes use [an extended version of Liquid](https://help.shopify.com/themes/liquid) with a variety of additional objects, tags, and filters. These extensions make it possible for Shopify Theme Liquid to access and manipulate a huge amount of store data, including products, a user's cart, Theme Editor settings, etc.
 
-Rendering Shopify Liquid locally on a developers machine (in a reliable, sustainable manor) is currently not possible due to the following realities:
+Rendering Shopify Liquid locally on a developers machine (in a reliable, sustainable manner) is currently not possible due to the following realities:
 
 1. The code for all Shopify Liquid features is written in Ruby and is tightly coupled to our databases and servers. In its current state, it would be extremely difficult for us to package this code as an independent library and share it without exposing Shopify's private internal workings. 
 
