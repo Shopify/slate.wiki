@@ -1,6 +1,10 @@
+> ⓘ As of Slate v1.0.0-beta.7, we are now defaulting to referencing assets using your local IP address on port 3001 (`xxx.xxx.xxx.xxx:3001`). We're still working out the kinks, one of which is how to create a SSL cert. This guide is still applicable for `beta.6` versions and below.
+
+> ⓘ The steps below only work in macOS.
+
 Slate uses a local Express server that serves most of your assets from `https://localhost:8080`. It's a good idea to create a trusted SSL certificate on your device so the assets, served via `https`, are never blocked.
 
-> ⓘ The below steps only work in macOS.
+
 
 1. Copy and paste the command below into your terminal to navigate to your home directory, create a folder called `.localhost_ssl`, and navigate to that folder:
 
