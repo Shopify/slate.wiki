@@ -33,6 +33,7 @@
 
 <div><a href="https://github.com/Shopify/slate/wiki/Create-Slate-Theme">• Create Slate Theme</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Slate-Analytics">• Slate Analytics</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/Slate-Configuration">• Slate Configuration</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Slate-CSSVar-Loader">• Slate CSSVar Loader</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Slate Tools">• Slate Tools</a></div>
 <div> </div>
