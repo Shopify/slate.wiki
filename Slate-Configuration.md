@@ -1,4 +1,4 @@
-Excluding [connecting to your store](https://github.com/Shopify/slate/wiki/3.-Connect-to-your-store), Slate should work out of the box without any additional configuration. For developers who want to customize their builds, Slate can be configured via a `slate.config.js` file found in the root of the theme.
+Excluding [connecting to your store](https://github.com/Shopify/slate/wiki/3.-Connect-to-your-store), Slate should work out of the box without any additional configuration. For developers who want to customize the default configurations of Slate, they can do so via a `slate.config.js` file found in the root of the theme.
 
 ## Editing slate.config.js
 
