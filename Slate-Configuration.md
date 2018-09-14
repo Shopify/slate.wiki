@@ -26,6 +26,24 @@ module.exports = {
 };
 ```
 
+## Production vs Development Builds
+Sometimes you want a configuration to be different depending on if your running a production build (`slate-tools build`) or development build (`slate-tools start`). To do this, you can take advantage of the `process.env.NODE_ENV` which Slate sets to `'production'` or `'development'`:
+
+```js
+module.exports = {
+  'webpack.postcss.plugins': (config) => {
+    const plugins = [autoprefixer];
+
+    // We only want to minify our CSS if we're building for production
+    if (process.env.NODE_ENV === 'production') {
+      plugins.push(cssnano(config.get('webpack.cssnano.settings'))
+    }
+    
+    return plugins;
+  },
+}
+```
+
 ## Configuration Values
 Configurations are declared within Slate packages, across various schema files. The best way 
 to learn about these configurations are to explore these files:
