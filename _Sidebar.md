@@ -27,6 +27,7 @@
 
 <div><a href="https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate">• How to create a trusted local SSL certificate</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/How-to-create-your-own-Starter-Theme">• How to create your own Starter Theme</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/How-to-update-Slate-version">• How to update Slate version</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/wiki/Reference"><strong>Reference</strong></a></div>
