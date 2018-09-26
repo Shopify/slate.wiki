@@ -101,7 +101,7 @@ You **must** include your style index file at the top of your `theme.js` file fo
 import '../styles/theme.scss';
 ```
 
-Liquid variables are accessible in `.css`, `.scss`, and `.sass` files via CSS custom properties that are declared in the `layout/theme.liquid`. For more information, visit the [Slate docs](https://github.com/Shopify/slate/wiki/Local-SASS-compilation).
+Liquid variables are accessible in `.css`, `.scss`, and `.sass` files via CSS custom properties that are declared in the `layout/theme.liquid`. For more information, visit the [Slate docs](https://github.com/Shopify/slate/wiki/Styles-with-Liquid#liquid-with-css-custom-properties).
 
 #### 10. SVGs
 
