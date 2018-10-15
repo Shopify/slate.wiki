@@ -10,7 +10,7 @@ Slate uses a local Express server to serve your assets locally. It's a good idea
 </table>
 
 <table class="image">
-<caption align="bottom"><em>An example of https requests to your local asset server being blocked</em></caption>
+<caption align="bottom"><em>An example of Chrome warning you of an untrusted https certificate</em></caption>
 <tr><td><img src="https://user-images.githubusercontent.com/4837696/46975769-81221880-d095-11e8-992d-ff0f0fe08bb9.png" alt="An example of Chrome warning you of an untrusted https certificate"/></td></tr>
 </table>
 
@@ -81,6 +81,6 @@ yarn start
 5. You should now get a security lock at the top of your window with no full-screen screen warnings and no ERR_CERT_COMMON_NAME_INVALID errors:
 
 <table class="image">
-<caption align="bottom"><em>An example of https requests to your local asset server being blocked</em></caption>
+<caption align="bottom"><em>No warnings or errors! All good start developing.</em></caption>
 <tr><td><img src="https://user-images.githubusercontent.com/4837696/46976079-6603d880-d096-11e8-96ae-78e02daf6852.png" alt="No warnings or errors! All good start developing."/></td></tr>
 </table>
