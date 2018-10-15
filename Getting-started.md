@@ -5,7 +5,8 @@ These steps include:
 1. [System requirements](https://github.com/Shopify/slate/wiki/1.-System-requirements)
 2. [Create a new Slate project](https://github.com/Shopify/slate/wiki/2.-Create-a-new-Slate-project)
 3. [Connect to your store](https://github.com/Shopify/slate/wiki/3.-Connect-to-your-store)
-4. [Start developing](https://github.com/Shopify/slate/wiki/4.-Start-developing)
+4. [Create a sign-signed SSL certificate](https://github.com/Shopify/slate/wiki/4.-Create-a-self-signed-SSL-certificate)
+5. [Start developing](https://github.com/Shopify/slate/wiki/5.-Start-developing)
 
 ***
 
