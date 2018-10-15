@@ -1,46 +1,86 @@
-> ⓘ As of Slate v1.0.0-beta.7, we are now defaulting to referencing assets using your local IP address on port 3001 (`xxx.xxx.xxx.xxx:3001`). We're still working out the kinks, one of which is how to create a SSL cert. This guide is still applicable for `beta.6` versions and below.
+# How to create a trusted local SSL certificate
 
 > ⓘ The steps below only work in macOS.
 
-Slate uses a local Express server that serves most of your assets from `https://localhost:8080`. It's a good idea to create a trusted SSL certificate on your device so the assets, served via `https`, are never blocked.
+Slate uses a local Express server to serve your assets locally. It's a good idea to create a trusted, self-signed SSL certificate on your device so the assets, served via `https`, are never blocked.
 
+<table class="image">
+<caption align="bottom"><em>An example of https requests to your local asset server being blocked</em></caption>
+<tr><td><img src="https://user-images.githubusercontent.com/4837696/46975905-d8c08400-d095-11e8-933e-d07af7212a49.png" alt="An example of https requests to your local asset server being blocked"/></td></tr>
+</table>
 
+<table class="image">
+<caption align="bottom"><em>An example of https requests to your local asset server being blocked</em></caption>
+<tr><td><img src="https://user-images.githubusercontent.com/4837696/46975769-81221880-d095-11e8-992d-ff0f0fe08bb9.png" alt="An example of Chrome warning you of an untrusted https certificate"/></td></tr>
+</table>
 
-1. Copy and paste the command below into your terminal to navigate to your home directory, create a folder called `.localhost_ssl`, and navigate to that folder:
+1. Run the following commands to install [mkcert](https://github.com/FiloSottile/mkcert). See the [installation docs](https://github.com/FiloSottile/mkcert#installation) for more details.
 
 ```
-cd && mkdir .localhost_ssl && cd .localhost_ssl
+brew install mkcert
 ```
 
-2. Copy and paste the command below to generate a new SSL certificate and key:
+2. Copy and paste the bash function into your terminal or into your `.bashrc` file:
 
+```bash
+function ssl-check() {
+    f=~/.localhost_ssl;
+    ssl_crt=$f/server.crt
+    ssl_key=$f/server.key
+    b=$(tput bold)
+    c=$(tput sgr0)
+    
+    local_ip=$(ipconfig getifaddr $(route get default | grep interface | awk '{print $2}'))
+    # local_ip=999.999.999 # (uncomment for testing)
+    
+    domains=(
+        "localhost"
+        "$local_ip"
+    )
+    
+    if [[ ! -f $ssl_crt ]]; then
+        echo -e "\n🛑  ${b}Couldn't find a Slate SSL certificate:${c}"
+        make_key=true
+    elif [[ ! $(openssl x509 -noout -text -in $ssl_crt | grep $local_ip) ]]; then
+        echo -e "\n🛑  ${b}Your IP Address has changed:${c}"
+        make_key=true
+    else
+        echo -e "\n✅  ${b}Your IP address is still the same.${c}"
+    fi
+    
+    if [[ $make_key == true ]]; then
+        echo -e "Generating a new Slate SSL certificate...\n"
+        count=$(( ${#domains[@]} - 1))
+        mkcert ${domains[@]}
+    
+        # Create Slate's default certificate directory, if it doesn't exist
+        test ! -d $f && mkdir $f
+    
+        # It appears mkcert bases its filenames off the number of domains passed after the first one.
+        # This script predicts that filename, so it can copy it to Slate's default location.
+        if [[ $count = 0 ]]; then
+            mv ./localhost.pem $ssl_crt
+            mv ./localhost-key.pem $ssl_key
+        else
+            mv ./localhost+$count.pem $ssl_crt
+            mv ./localhost+$count-key.pem $ssl_key
+        fi
+    fi
+}
 ```
-openssl req \
-    -newkey rsa:2048 \
-    -x509 \
-    -nodes \
-    -keyout server.key \
-    -new \
-    -out server.crt \
-    -subj /CN=localhost \
-    -reqexts SAN \
-    -extensions SAN \
-    -config <(cat /System/Library/OpenSSL/openssl.cnf \
-        <(printf '[SAN]\nsubjectAltName=DNS:localhost')) \
-    -sha256 \
-    -days 3650
+3. Run the function you just declared in step 2:
+```bash
+ssl-check
 ```
 
-3. Open the current folder by entering `open .` in your terminal, and double-click on the `server.crt` file.
+4. Start Slate:
+```bash
+yarn start
+```
 
-4. The Keychain Access app will open. Click `Add Certificate`.
+5. You should now get a security lock at the top of your window with no full-screen screen warnings and no ERR_CERT_COMMON_NAME_INVALID errors:
 
-5. In the side navigation column of the Keychain Access app, in the `Category` panel, click `Certificates` and double click the `localhost` certificate from the list of certificates that was just created.
-
-6. Once the window has opened, open the `Trust` accordion panel.
-
-7. Update the `Secure Sockets Layer (SSL)` value to `Always Trust`.
-
-8. Close the window and you will be prompted to input your password to save your changes.
-
-9. Your device is now all set up to trust `https://localhost`!
+<table class="image">
+<caption align="bottom"><em>An example of https requests to your local asset server being blocked</em></caption>
+<tr><td><img src="https://user-images.githubusercontent.com/4837696/46976079-6603d880-d096-11e8-96ae-78e02daf6852.png" alt="No warnings or errors! All good start developing."/></td></tr>
+</table>
