@@ -1,5 +1,3 @@
-# How to create a trusted local SSL certificate
-
 > ⓘ The steps below only work in macOS.
 
 Slate uses a local Express server to serve your assets locally. It's a good idea to create a trusted, self-signed SSL certificate on your device so the assets, served via `https`, are never blocked.
