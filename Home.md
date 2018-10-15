@@ -17,10 +17,6 @@ Slate is a command line tool for developing Shopify Themes. It is designed to as
 * [Asset minification](https://github.com/Shopify/slate/wiki/Asset-minification)
 * [Configuration via slate.config.js](https://github.com/Shopify/slate/wiki/Slate-Configuration)
 
-### Guides
-
-* [How to create a trusted local SSL certificate](https://github.com/Shopify/slate/wiki/How-to-create-a-trusted-local-SSL-certificate)
-
 ### Contributing
 
 For help on setting up the repo locally, building, testing, and contributing
