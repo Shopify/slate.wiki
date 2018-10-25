@@ -116,7 +116,7 @@ The aforementioned [files and folders are required by Shopify](https://help.shop
 
 `src/scripts`
 
-This folder constains all your JS modules. See the [Template and Layout Bundles](• Template and layout bundles) page for more details on the contents of `src/scripts`.
+This folder constains all your JS modules. See the [Template and Layout Bundles](https://github.com/Shopify/slate/wiki/Template-and-layout-bundles) page for more details on the contents of `src/scripts`.
 
 You can use ES6/ES2015's standard, which allows you to require your modules with the `import` syntax:
 
