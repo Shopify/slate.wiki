@@ -14,19 +14,15 @@ A Slate project consists of the following file structure:
 ├── slate.config.js [6]
 ├── yarn.lock [7]
 └── src
-   ├── assets
-   │   ├── fonts
-   │   ├── images
-   │   ├── scripts [8]
-   │   └── styles [9]
-   │   └── svg [10]
-   │   └── static [11]
-   ├── config [12]
-   ├── layout [12]
-   ├── locales [12]
-   ├── sections [12]
-   ├── snippets [12]
-   └── templates [12]
+   ├── assets [8]
+   ├── config [9]
+   ├── layout [9]
+   ├── locales [9]
+   ├── scripts [10]
+   ├── sections [9]
+   ├── snippets [9]
+   ├── styles [11]
+   └── templates [9]
 ```
 
 #### 1. Babel config
@@ -75,9 +71,50 @@ The Slate config file enables users to customize Slate to their specific needs. 
 
 The Shopify Themes Team uses [Yarn](https://yarnpkg.com/en/) while developing themes because of its speed. However, Starter Theme works with NPM as well. Simply delete the `yarn.lock` file and run `npm install` to install the list of dependencies.
 
-#### 8. JavaScript files
+#### 8. Assets folder
 
-`src/assets/scripts`
+`src/assets/`
+
+Sometimes you need the ability to upload unmodified files to the Shopify server. This is where the `assets` directory comes in. Any files placed inside this directory will be uploaded, as-is, to Shopify.  
+
+Files can be referenced in your theme by their file name, such as:
+```html
+<img src="{{ my-image.jpg | asset_url }}" />
+```
+
+You can organize your files within folders inside the `assets` directory, and still reference them by file name. For example, the following image would still be referenced the exact same as the example above:
+```
+└── assets
+   └── images 
+      └── my-image.jpg 
+```
+
+⚠ Slate flattens the folders found in the `assets` directory on build. If you decide to use folders inside your assets directory, avoid duplicate file names because only one file with that file name can exist when the Slate theme is built. The example below shows two images with the same name `my-image.jpg` resulting in only one of the images being included in the compiled theme 
+```
+└── src
+   └── assets
+      ├── image-collection-a 
+      │   └── my-image.jpg 
+      └── image-collection-b
+         └── my-image.jpg 
+```
+
+Compiles to:
+```
+└── dist
+   └── assets
+      └── my-image.jpg 
+```
+
+#### 9. Shopify required files and folders
+
+`src/config`, `src/layout/theme.liquid`, `src/locales`, `src/sections`, `src/snippets`, `src/templates/*.liquid`
+
+The aforementioned [files and folders are required by Shopify](https://help.shopify.com/themes/development/templates) for any given theme.
+
+#### 10. JavaScript files
+
+`src/scripts`
 
 This folder constains all your JS modules. A `theme.js` must be present, as it will act as the entry point for your JS application.
 
@@ -89,9 +126,9 @@ import Foo from './modules/foo';
 // const Bar = require('./modules/bar') is also available if that's your jam!
 ```
 
-#### 9. Sass, SCSS and CSS files
+#### 11. Sass, SCSS and CSS files
 
-`src/assets/styles`
+`src/styles`
 
 Slate fully supports `.css`, `.scss` and `.sass` files and their syntax, including `@import`.
 
@@ -102,27 +139,3 @@ import '../styles/theme.scss';
 ```
 
 Liquid variables are accessible in `.css`, `.scss`, and `.sass` files via CSS custom properties that are declared in the `layout/theme.liquid`. For more information, visit the [Slate docs](https://github.com/Shopify/slate/wiki/Styles-with-Liquid#liquid-with-css-custom-properties).
-
-#### 10. SVGs
-
-`src/assets/svg`
-
-On build, Slate moves all SVGs contained within this folder to the `snippets/` folder and renames them to `.liquid` files. To use an SVG in your theme, include it like any other snippet:
-
-```liquid
-{% include 'icon-shopify' %}
-```
-
-#### 11. Static folder
-
-`src/assets/static`
-
-Sometimes you need the ability to upload unmodified files to the Shopify server. This is where the `static` directory comes in. Any files placed inside this directory will be uploaded, as-is, to Shopify. To reference them in your `.liquid` files, you'll want to [ensure Webpack doesn't parse your liquid filters](https://github.com/Shopify/slate/wiki/Slate%20Tools#how-to-prevent-webpack-from-parsing-some-liquid-methods-and-filters) when referencing those files.
-
-This special directory can be useful for files added by plugins you've installed, or for when you need to construct an image URL in Liquid.
-
-#### 12. Shopify required files and folders
-
-`src/config`, `src/layout/theme.liquid`, `src/locales`, `src/sections`, `src/snippets`, `src/templates/*.liquid`
-
-The aforementioned [files and folders are required by Shopify](https://help.shopify.com/themes/development/templates) for any given theme.
