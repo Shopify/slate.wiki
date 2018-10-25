@@ -27,9 +27,7 @@ The settings_data.json file is used to keep track of any changes you've made to 
 
 Slate will detect if you are about to upload `settings_data.json`, and prompt you to confirm your action and the potential for overwriting out-of-sync changes.
 
-## Local development asset server
-Slate v1.0 introduces a local server which compiles and serves theme assets locally. By serving assets locally, developers don't need to wait for assets to be uploaded to Shopify servers to see the changes they are making. When combined with Hot Module Reloading, developers see changes in their code reflected almost instantly.
-
-Local Development Asset Server only serves assets, not `.liquid` files. There is currently no easy way to compile Liquid files off of Shopify servers. We are aware of how this impacts development and doing our best to find a solution.
+## Local development server
+Slate v1.0 introduces a local server which compiles and serves theme JavaScript and CSS locally. By serving these assets locally, developers don't need to wait for them to be uploaded to Shopify servers to preview the changes they are making. When combined with Hot Module Reloading, developers see changes in their code reflected almost instantly.
 
 Developers wanting to share an instance of their store with other developers are often confused when they see their store appear broken. Because CSS and JavaScript are being served locally, your theme won’t function on any machine other than the one the Express server is currently running on.
