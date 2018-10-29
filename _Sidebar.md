@@ -10,6 +10,7 @@
 <div><a href="https://github.com/Shopify/slate/wiki/3.-Connect-to-your-store">3. Connect to your store</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/4.-Create-a-self-signed-SSL-certificate">4. Create a self-signed SSL certificate</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/5.-Start-developing">5. Start developing</a></div>
+<div><a href="https://github.com/Shopify/slate/wiki/6.-Commands">6. Commands</a></div>
 <div> </div>
 
 <div><strong><a href="https://github.com/Shopify/slate/wiki/Concepts">Concepts</a></strong></div>
@@ -37,7 +38,6 @@
 <div><a href="https://github.com/Shopify/slate/wiki/Slate-Analytics">• Slate Analytics</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Slate-Configuration">• Slate Configuration</a></div>
 <div><a href="https://github.com/Shopify/slate/wiki/Slate-CSSVar-Loader">• Slate CSSVar Loader</a></div>
-<div><a href="https://github.com/Shopify/slate/wiki/Slate Tools">• Slate Tools</a></div>
 <div> </div>
 
 <div><a href="https://github.com/Shopify/slate/blob/master/CONTRIBUTING.md"><strong>Contributing</strong></a></div>
