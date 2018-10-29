@@ -8,9 +8,11 @@ As a [Shopify Partner](https://www.shopify.ca/partners/program-features), you ca
 
 1. Visit the Shopify Partner Program page
 2. Enter your email and fill out the form
-
+![](https://user-images.githubusercontent.com/6691035/47668740-a3309600-db7f-11e8-9e38-82b0825255da.png)
 3. Create a new partner account and fill out the form
+![](https://user-images.githubusercontent.com/6691035/47668829-d5da8e80-db7f-11e8-9a2d-71690b6baeb2.png)
 4. You are now ready to create your first development store!
+![](https://user-images.githubusercontent.com/6691035/47668885-fc98c500-db7f-11e8-9403-a4e6960b7553.png)
 
 ## Filling your store with content
 
@@ -24,7 +26,9 @@ Shopify has create their own [developer tools app](https://www.shopify.com/partn
 
 1. Follow the instructions to [install the app](https://github.com/shopifypartners/developer-tools#installation)
 2. Once the application is installed and you are authenticated, you can search for `Data generator`
+![](https://user-images.githubusercontent.com/6691035/47668968-2d78fa00-db80-11e8-88b8-673212a9cc5f.png)
 3. Fill in the different options and click on `Start`
+![](https://user-images.githubusercontent.com/6691035/47669118-86e12900-db80-11e8-84ea-842761442d7b.png)
 
 ### CSV import
 
