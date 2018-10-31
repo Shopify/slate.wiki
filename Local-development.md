@@ -1,110 +1,33 @@
-Template and layout bundles are a build-time optimization which ensures that only the JS and CSS needed for the current page is downloaded and executed. This optimization results in improved page load speed, especially on mobile devices with limited computing power and network capacity.
+Local development in Shopify Themes is pretty unique, and probably unlike anything you've previously encountered. In fact, with Slate local development you're still deploying and viewing pages from Shopify servers, so technically it's not *really* local development. Let's explore why Slate takes this approach, and what makes local development in Shopify unique.
 
-## Project file structure
-In order to take advantage of template and layout bundles, your Slate project's `script/` folder must include the following folders:
+## Developing with Shopify Liquid
+Liquid is a templating language created by Shopify and written in Ruby. It is now available as an [open source project](https://github.com/Shopify/liquid) on GitHub, and used by many different software projects and companies. Liquid is the backbone of all Shopify themes, and is used to load dynamic content to the pages of online stores.
 
-```
-└── src
-   └── scripts
-      ├── layout
-      └── templates
-```
+Shopify Themes use [an extended version of Liquid](https://help.shopify.com/themes/liquid) with a variety of additional objects, tags, and filters. These extensions make it possible for Shopify Theme Liquid to access and manipulate a huge amount of store data, including products, a user's cart, Theme Editor settings, etc.
 
-On build, Slate will look for each file in the `scripts/layout` and `scripts/templates` folders and see if there is a matching file in the `src/layout` and `src/templates` folders. If there is a match, a template or layout bundle is created for that match.
+Rendering Shopify Liquid locally on a developers machine (in a reliable, sustainable manner) is currently not possible due to the following realities:
 
-Let's take a look at an example file structure and explore how Slate matches files to create bundles:
+1. The code for all Shopify Liquid features is written in Ruby and is tightly coupled to our databases and servers. In its current state, it would be extremely difficult for us to package this code as an independent library and share it without exposing Shopify's private internal workings. 
 
-```
-└── src
-   ├── scripts
-   │  ├── layout
-   │  │  ├── password.js
-   │  │  └── theme.js
-   │  └── templates
-   │     ├── index.js
-   │     └── product.js
-   ├── layout
-   │  └── theme.liquid
-   └── templates
-      ├── collection.liquid
-      ├── index.liquid
-      └── product.liquid
-```
+2. Shopify Liquid is extended as we release new features, which means it is constantly changing. If we had a separate, local-development Shopify Liquid renderer, we would need to duplicate any new logic which means twice as much work and more potential for error.
 
-In the example above, we have a few standard files and folders you might expect to find in a Slate project. We have our main layout file (`theme.liquid`), three template files (`collection.liquid`, `index.liquid`, and `product.liquid`), and various JS files within our `scripts/` folder.
+Because it is currently not possible to render Shopify Liquid locally in a reliable manner, Slate relies on Shopify servers to do the work so you can preview your changes as you develop. **This means that any changes you make while developing with Slate will be deployed to the theme you have specified**.
 
-Upon calling `slate-tools build`, Slate will look for matching template and layout files inside the `scripts/` folder and generate the following JS bundles:
+We realize that that deploying to Shopify servers introduces a level of risk while developing, such as possibly overwriting files on your live theme or erasing Theme Editor customizations. 
 
-- `layout.theme.js`: Both `theme.liquid` and `theme.js` exist.
-- `template.index.js`: Both `index.liquid` and `index.js` exist.
-- `template.product.js`: Both `product.liquid` and `product.js` exist. 
+Luckily, Slate comes with a few handy features which help reduce these risks as well as improve the experience of developing with a external server.
 
-Note that the following bundles **are not** generated:
+## Prompt if deploying to published theme
 
-- `layout.password.js`: Slate cannot find a `layout/password.liquid` file.
-- `template.collection.js`: Slate cannot find a `scripts/templates/collection.js` file.
+Slate uses [deploy environments](https://github.com/Shopify/slate/wiki/Deploy-environments) to specify which store and theme it should be deploying files too. If you are about to deploy to your store's [currently published theme](https://help.shopify.com/manual/using-themes/organizing-themes/publishing-themes), Slate will prompt you before continuing.
 
-## Shared JS dependencies chunking
+## Prompt if deploying settings_data.json
 
-A critical optimization needed for template and layout bundles to be successful is to split shared dependencies between bundles into separate chunks. This reduces the amount of duplicate code included in each bundle and further improves page load performance.
+The settings_data.json file is used to keep track of any changes you've made to your theme in the Shopify Theme Editor. It is not uncommon for the `settings_data.json` file in your Slate project to become out of sync with the `setting_data.json` file on your store. When this happens and you deploy your Slate project, your store's `settings_data.json` will be overwritten with the version inside your Slate project. This can result in losing changes you've made in the Theme Editor.
 
-Let's continue with the file structure from the previous example, and see how shared dependencies are separated:
+Slate will detect if you are about to upload `settings_data.json`, and prompt you to confirm your action and the potential for overwriting out-of-sync changes.
 
-*index.js*
-```
-@import depA from 'depA';
-@import depB from 'depB';
-```
+## Local development server
+Slate v1.0 introduces a local server which compiles and serves theme JavaScript and CSS locally. By serving these assets locally, developers don't need to wait for them to be uploaded to Shopify servers to preview the changes they are making. When combined with Hot Module Reloading, developers see changes in their code reflected almost instantly.
 
-*product.js*
-```
-@import depB from 'depB';
-@import depC from 'depC';
-```
-
-In the example above, we have 2 files which each import 2 dependencies. Both files have a shared dependency, `depB`. Instead of bundling `depB` into `template.index.js` and again in `template.product.js`, Slate splits `depB` into its own bundle chunk. The resulting generated files are:
-
-- `template.index.js`: Code that is only used on the index template.
-- `template.product.js`: Code that is only used on the product template.
-- `template.index@template.product.js`: Code that is used on both index and product templates.
-
-## Template and layout styles
-
-It's also possible to structure your styles so that only those needed for the current page are loaded. This is made possible by the JS bundling mentioned above. Let's take a look at what a typical Slate project might look like and how it would take advantage of template and layout styles.
-
-*layout/theme.js*
-```
-import '../../styles/layout/theme.scss';
-```
-
-*product.js*
-```
-import '../../styles/templates/product.scss';
-```
-
-Looking at the above examples, we can see that we are importing two different SCSS files. We can expect that `theme.scss` contains global styles that are used through most of the theme's pages, such as header and navigation styles. `product.scss` might include styles that are specific to the product template, such as a product image gallery.
-
-The following imports would generate the following files:
-- layout.theme.css.liquid
-- template.product.css.liquid
-
-> Unlike JS, we are unable to split shared dependencies between template and layout styles. If you're not careful, this could mean that your users will end up downloading the same styles more than once. Make sure to keep this in mind!
-
-## Including generated bundles in your theme
-
-Now that you have template and layout bundles with shared dependency chunking, you'll notice that there are a lot of JS files in your compiled Slate project (found in the `dist` folder). It would be pretty tedious to code and manage all the `<script>` tags for each of these assets. So let's have Slate handle this!
-
-Slate generates `script-tags.liquid` and `styles-tags.liquid` snippets which include `<script>` and `<link>` tags needed for each bundle. These snippets also include all the liquid logic needed to selectively load these bundles based on the current template and layout. All you need to do is include these snippets in your layout files.
-
-For example, here is what you would include in your `layout/theme.liquid`:
-
-```
-{% include 'style-tags', layout: 'theme' %}
-{% include 'script-tags', layout: 'theme' %}
-```
-
-where the `layout` option value is the name of the layout.
-
-## More resources and examples
-- [Shopify Starter Theme](https://github.com/Shopify/starter-theme)
-- [Webpack Split Chunks Plugin](https://webpack.js.org/plugins/split-chunks-plugin/)
+Developers wanting to share an instance of their store with other developers are often confused when they see their store appear broken. Because CSS and JavaScript are being served locally, your theme won’t function on any machine other than the one the Express server is currently running on.
