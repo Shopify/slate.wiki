@@ -5,10 +5,9 @@ In order to take advantage of template and layout bundles, your Slate project's 
 
 ```
 └── src
-   ├── assets
-   │   └── scripts
-   │       ├── layout
-   │       └── templates
+   └── scripts
+   │   ├── layout
+   │   └── templates
    ├── layout
    └── templates
 ```
@@ -19,14 +18,13 @@ Let's take a look at an example file structure and explore how Slate matches fil
 
 ```
 └── src
-   ├── assets
-   │   └── scripts
-   │       ├── layout
-   │       │   ├── password.js
-   │       │   └── theme.js
-   │       └── templates
-   │           ├── index.js
-   │           └── product.js
+   └── scripts
+   │   ├── layout
+   │   │   ├── password.js
+   │   │   └── theme.js
+   │   └── templates
+   │       ├── index.js
+   │       └── product.js
    ├── layout
    │   └── theme.liquid
    └── templates
